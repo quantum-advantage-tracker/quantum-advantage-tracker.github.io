@@ -7,7 +7,7 @@ npm run lint     # ESLint (flat config extending eslint-config-next)
 npm run format   # Prettier write across the repo
 ```
 
-There is no test runner. CI (`.github/workflows/ci.yml`) runs `npm run lint` and `npm run build` on every PR — both must pass. Pre-commit runs `lint-staged` (eslint --fix + prettier) via `simple-git-hooks`. Node 24.x is pinned in `package.json#engines`.
+There is no test runner. CI (`.github/workflows/ci.yml`) runs `npm run lint` and `npm run build` on every PR — both must pass. Pre-commit runs `lint-staged` (eslint --fix + prettier) via `simple-git-hooks`. Node 24.x is pinned in `package.json#devEngines`.
 
 The deployed build sets `PAGES_BASE_PATH` (see `next.config.ts` and `.github/workflows/deploy.yml`); to mirror the deployed paths locally, set the same env var before `npm run build`.
 
