@@ -233,5 +233,16 @@
     "notes": "ClaudeCode (Claude Opus 5) helped with this submission",
     "authors": "Matteo A. C. Rossi",
     "institutions": "Algorithmiq"
+  },
+  {
+    "createdAt": "2026-05-22T08:35:13Z",
+    "url": "https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/issues/172",
+    "name": "PEPS-BP (BD=700), ZZd3, 51qx16c",
+    "circuit": "floquet_mixed_field_ising_zzd3_51qx16c",
+    "observableValue": 0.2519062,
+    "method": "Belief Propagation TN (PEPS-BP), BD=700",
+    "institutions": "Qedma, IBM, Riken, BlueQubit",
+    "runtimeClassical": 398093,
+    "computeResourcesClassical": "128 vCPUs (AMD EPYC 7R13), 334 GiB RAM (allocated)"
   }
 ]
