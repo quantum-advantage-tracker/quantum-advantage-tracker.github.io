@@ -255,5 +255,16 @@
     "institutions": "Qedma, IBM, Riken, BlueQubit",
     "runtimeClassical": 24307,
     "computeResourcesClassical": "12,288 Fugaku nodes (utilizing 65,536 Fugaku cores)"
+  },
+  {
+    "createdAt": "2026-06-30T17:58:52Z",
+    "url": "https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/issues/199",
+    "name": "ibm_boston_56x1588_96ns",
+    "circuit": "operator_loschmidt_echo_56x1488",
+    "observableValue": 0.236,
+    "method": "Global rescaling",
+    "runtimeQuantum": 1740,
+    "computeResourcesQuantum": "ibm_boston",
+    "institutions": "IBM, Algorithmiq, Flatiron Institute"
   }
 ]
