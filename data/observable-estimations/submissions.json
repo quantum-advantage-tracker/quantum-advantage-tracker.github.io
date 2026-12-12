@@ -330,5 +330,16 @@
     "runtimeClassical": 3471,
     "computeResourcesQuantum": "ibm_boston",
     "computeResourcesClassical": "32 CPUS, 32 GB"
+  },
+  {
+    "createdAt": "2026-05-22T08:24:49Z",
+    "url": "https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/issues/169",
+    "name": "PEPS-BP (BD=700), ZZd2, 51qx16c",
+    "circuit": "floquet_mixed_field_ising_zzd2_51qx16c",
+    "observableValue": 0.30682474,
+    "method": "Belief Propagation TN (PEPS-BP), BD=700",
+    "institutions": "Qedma, IBM, Riken, BlueQubit",
+    "runtimeClassical": 395319,
+    "computeResourcesClassical": "128 vCPUs (AMD EPYC 7R13), 334 GiB RAM (allocated)"
   }
 ]
