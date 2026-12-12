@@ -177,6 +177,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
         with:
+          # Check out the current tip of main, not github.sha: for issue_comment
+          # events github.sha is frozen when the comment is made, so a run that
+          # queued behind another apply would push on top of a stale main.
+          ref: main
           token: ${{ secrets.APPLIER_TOKEN }}
 
       - name: Modify submissions file
