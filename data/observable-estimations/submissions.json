@@ -288,5 +288,17 @@
     "runtimeQuantum": 1740,
     "computeResourcesQuantum": "ibm_pittsburgh",
     "institutions": "IBM, Algorithmiq, Flatiron Institute"
+  },
+  {
+    "createdAt": "2026-05-22T07:20:18Z",
+    "url": "https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/issues/166",
+    "name": "PEPS-BP (BD=700), mag, 51qx16c",
+    "circuit": "floquet_mixed_field_ising_mag_51qx16c",
+    "observableValue": 0.4417984,
+    "method": "Belief Propagation TN (PEPS-BP), BD=700",
+    "institutions": "Qedma, IBM, Riken, BlueQubit",
+    "runtimeClassical": 392770,
+    "computeResourcesClassical": "128 vCPUs (AMD EPYC 7R13), 334 GiB RAM (allocated)",
+    "notes": "We thank Joseph Tindall, who reviewed this submission, for pointing us to the <a href=\"https://joeyt1994.github.io/TensorNetworkQuantumSimulator.jl/\" target=\"_blank\" rel=\"noopener noreferrer\">TensorNetworkQuantumSimulator.jl</a> package and providing an additional benchmark: a simulation with bond dimension 512 on an RTX A100 GPU reaches a simulation fidelity of 0.6911 in 892 seconds, with a magnetization expectation value of 0.456499, using this package."
   }
 ]
