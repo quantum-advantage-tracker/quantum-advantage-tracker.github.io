@@ -10,6 +10,9 @@
     "start": "next start",
     "typecheck": "next typegen && tsc --noEmit"
   },
+  "allowScripts": {
+    "simple-git-hooks@2.14.0": true
+  },
   "simple-git-hooks": {
     "pre-commit": "npx lint-staged"
   },
@@ -36,36 +39,36 @@
   "dependencies": {
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "lucide-react": "^1.66.0",
-    "next": "16.4.4",
-    "nuqs": "^2.10.2",
-    "radix-ui": "^1.8.1",
+    "lucide-react": "^1.91.0",
+    "next": "16.5.1",
+    "nuqs": "^2.10.3",
+    "radix-ui": "^1.8.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "recharts": "^3.10.1",
-    "tailwind-merge": "^3.7.0"
+    "recharts": "^3.11.3",
+    "tailwind-merge": "^3.7.3"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.3.4",
-    "@types/node": "^24.19.2",
-    "@types/react": "^19.3.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "eslint": "^10.14.0",
-    "eslint-config-next": "16.4.4",
-    "lint-staged": "^17.6.0",
-    "prettier": "^3.9.10",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "16.5.1",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.2",
     "prettier-plugin-organize-imports": "^4.3.0",
     "prettier-plugin-packagejson": "^3.1.0",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "simple-git-hooks": "^2.14.0",
-    "tailwindcss": "^4.3.4",
+    "tailwindcss": "^4.3.5",
     "tw-animate-css": "^1.4.0",
     "typescript": "^6.0.3"
   },
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "24"
+      "version": "26"
     },
     "packageManager": {
       "name": "npm",
