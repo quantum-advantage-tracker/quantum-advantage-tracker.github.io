@@ -192,7 +192,7 @@
     "errorBoundLow": 0.1984,
     "errorBoundHigh": 0.2238,
     "method": "QESEM, IBM (unbiased)",
-    "institutions": "Qedma, IBM, Riken, BlueQubit",
+    "institutions": "Qedma, IBM, RIKEN, BlueQubit",
     "runtimeQuantum": 6228,
     "runtimeClassical": 3471,
     "computeResourcesQuantum": "ibm_boston",
@@ -205,7 +205,7 @@
     "circuit": "floquet_mixed_field_ising_zzd3_51qx16c",
     "observableValue": 0.183429,
     "method": "SPP, ORQA  with eps0=5e-8 and W=16",
-    "institutions": "Qedma, IBM, Riken, BlueQubit",
+    "institutions": "Qedma, IBM, RIKEN, BlueQubit",
     "runtimeClassical": 7960,
     "computeResourcesClassical": "12,288 Fugaku nodes (utilizing 65,536 Fugaku cores)"
   },
@@ -241,7 +241,7 @@
     "circuit": "floquet_mixed_field_ising_zzd3_51qx16c",
     "observableValue": 0.2519062,
     "method": "Belief Propagation TN (PEPS-BP), BD=700",
-    "institutions": "Qedma, IBM, Riken, BlueQubit",
+    "institutions": "Qedma, IBM, RIKEN, BlueQubit",
     "runtimeClassical": 398093,
     "computeResourcesClassical": "128 vCPUs (AMD EPYC 7R13), 334 GiB RAM (allocated)"
   },
@@ -252,7 +252,7 @@
     "circuit": "floquet_mixed_field_ising_mag_51qx16c",
     "observableValue": 0.38697176,
     "method": "SPP, ORQA  with eps0=1e-9 and W=20",
-    "institutions": "Qedma, IBM, Riken, BlueQubit",
+    "institutions": "Qedma, IBM, RIKEN, BlueQubit",
     "runtimeClassical": 24307,
     "computeResourcesClassical": "12,288 Fugaku nodes (utilizing 65,536 Fugaku cores)"
   },
@@ -296,7 +296,7 @@
     "circuit": "floquet_mixed_field_ising_mag_51qx16c",
     "observableValue": 0.4417984,
     "method": "Belief Propagation TN (PEPS-BP), BD=700",
-    "institutions": "Qedma, IBM, Riken, BlueQubit",
+    "institutions": "Qedma, IBM, RIKEN, BlueQubit",
     "runtimeClassical": 392770,
     "computeResourcesClassical": "128 vCPUs (AMD EPYC 7R13), 334 GiB RAM (allocated)",
     "notes": "We thank Joseph Tindall, who reviewed this submission, for pointing us to the <a href=\"https://joeyt1994.github.io/TensorNetworkQuantumSimulator.jl/\" target=\"_blank\" rel=\"noopener noreferrer\">TensorNetworkQuantumSimulator.jl</a> package and providing an additional benchmark: a simulation with bond dimension 512 on an RTX A100 GPU reaches a simulation fidelity of 0.6911 in 892 seconds, with a magnetization expectation value of 0.456499, using this package."
@@ -310,7 +310,7 @@
     "errorBoundLow": 0.25,
     "errorBoundHigh": 0.2814,
     "method": "QESEM, IBM (unbiased)",
-    "institutions": "Qedma, IBM, Riken, BlueQubit",
+    "institutions": "Qedma, IBM, RIKEN, BlueQubit",
     "runtimeQuantum": 6228,
     "runtimeClassical": 3471,
     "computeResourcesQuantum": "ibm_boston",
@@ -325,7 +325,7 @@
     "errorBoundLow": 0.3692,
     "errorBoundHigh": 0.4117,
     "method": "QESEM, IBM (unbiased)",
-    "institutions": "Qedma, IBM, Riken, BlueQubit",
+    "institutions": "Qedma, IBM, RIKEN, BlueQubit",
     "runtimeQuantum": 6228,
     "runtimeClassical": 3471,
     "computeResourcesQuantum": "ibm_boston",
@@ -338,7 +338,7 @@
     "circuit": "floquet_mixed_field_ising_zzd2_51qx16c",
     "observableValue": 0.30682474,
     "method": "Belief Propagation TN (PEPS-BP), BD=700",
-    "institutions": "Qedma, IBM, Riken, BlueQubit",
+    "institutions": "Qedma, IBM, RIKEN, BlueQubit",
     "runtimeClassical": 395319,
     "computeResourcesClassical": "128 vCPUs (AMD EPYC 7R13), 334 GiB RAM (allocated)"
   },
@@ -351,6 +351,6 @@
     "method": "SPP, ORQA  with eps0=1e-11 and W=11",
     "runtimeClassical": 52679,
     "computeResourcesClassical": "12,288 Fugaku nodes (utilizing 65,536 Fugaku cores)",
-    "institutions": "Qedma, IBM, Riken, BlueQubit"
+    "institutions": "Qedma, IBM, RIKEN, BlueQubit"
   }
 ]

@@ -190,7 +190,7 @@
     "runtimeClassical": 2236,
     "computeResourcesClassical": "32 nodes, each equipped with eight NVIDIA H100 GPUs",
     "authors": "Hidetaka Manabe, Hanfeng Gu, Feng Pan",
-    "institutions": "Singapore University of Technology and Design (SUTD), NVIDIA Corporation"
+    "institutions": "Singapore University of Technology and Design, Nvidia"
   },
   {
     "createdAt": "2026-09-11T17:12:33Z",
