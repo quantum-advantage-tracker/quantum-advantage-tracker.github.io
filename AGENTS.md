@@ -50,3 +50,21 @@ If you change a submission field, update **all** of: the relevant issue template
 Google Analytics 4 is loaded under **Google Consent Mode v2** (`src/components/analytics/`, shared logic in `src/lib/consent.ts`). gtag boots with every consent category defaulted to `denied`; only `analytics_storage` upgrades to `granted` after the user clicks Accept in the `CookieConsent` banner, and the choice is persisted in `localStorage`. All of it is inert unless `NEXT_PUBLIC_GOOGLE_ANALYTICS_ID` (a GA4 `G-XXXXXXXX` id) is set at build time — provided in production via the `NEXT_PUBLIC_GOOGLE_ANALYTICS_ID` GitHub Actions repository variable (see `deploy.yml`). To test locally, set `NEXT_PUBLIC_GOOGLE_ANALYTICS_ID` in `.env.local` before `npm run dev`.
 
 **Page views on in-app navigation.** The app navigates via `next/link` (soft navigation using the History API), so there is no full page reload between routes. Client-side navigations are counted by GA4's **Enhanced Measurement** ("Page changes based on browser history events", enabled on the property) — `page_view` fires "each time the page loads _or_ the browser history state is changed". There is deliberately **no** manual route-change tracking in the code; adding one would double-count every soft navigation. Keep the Enhanced Measurement option enabled on the GA4 property.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->
