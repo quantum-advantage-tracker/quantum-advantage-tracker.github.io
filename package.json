@@ -72,5 +72,8 @@
       "version": "12",
       "onFail": "warn"
     }
+  },
+  "allowScripts": {
+    "simple-git-hooks@2.14.0": true
   }
 }
