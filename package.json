@@ -10,6 +10,9 @@
     "start": "next start",
     "typecheck": "next typegen && tsc --noEmit"
   },
+  "allowScripts": {
+    "simple-git-hooks@2.14.0": true
+  },
   "simple-git-hooks": {
     "pre-commit": "npx lint-staged"
   },
@@ -72,8 +75,5 @@
       "version": "12",
       "onFail": "warn"
     }
-  },
-  "allowScripts": {
-    "simple-git-hooks@2.14.0": true
   }
 }
