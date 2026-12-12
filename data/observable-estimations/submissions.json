@@ -315,5 +315,20 @@
     "runtimeClassical": 3471,
     "computeResourcesQuantum": "ibm_boston",
     "computeResourcesClassical": "32 CPUS 32 GB"
+  },
+  {
+    "createdAt": "2026-05-22T08:08:03Z",
+    "url": "https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/issues/167",
+    "name": "QESEM (unbiased), ibm_boston, mag, 51qx16c",
+    "circuit": "floquet_mixed_field_ising_mag_51qx16c",
+    "observableValue": 0.3904,
+    "errorBoundLow": 0.3692,
+    "errorBoundHigh": 0.4117,
+    "method": "QESEM, IBM (unbiased)",
+    "institutions": "Qedma, IBM, Riken, BlueQubit",
+    "runtimeQuantum": 6228,
+    "runtimeClassical": 3471,
+    "computeResourcesQuantum": "ibm_boston",
+    "computeResourcesClassical": "32 CPUS, 32 GB"
   }
 ]
