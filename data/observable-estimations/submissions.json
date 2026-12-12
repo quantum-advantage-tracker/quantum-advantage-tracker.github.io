@@ -341,5 +341,16 @@
     "institutions": "Qedma, IBM, Riken, BlueQubit",
     "runtimeClassical": 395319,
     "computeResourcesClassical": "128 vCPUs (AMD EPYC 7R13), 334 GiB RAM (allocated)"
+  },
+  {
+    "createdAt": "2026-07-08T07:50:07Z",
+    "url": "https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/issues/220",
+    "name": "SPP (eps0=1e-11, W=11), mag, 51qx16c",
+    "circuit": "floquet_mixed_field_ising_mag_51qx16c",
+    "observableValue": 0.41111,
+    "method": "SPP, ORQA  with eps0=1e-11 and W=11",
+    "runtimeClassical": 52679,
+    "computeResourcesClassical": "12,288 Fugaku nodes (utilizing 65,536 Fugaku cores)",
+    "institutions": "Qedma, IBM, Riken, BlueQubit"
   }
 ]
