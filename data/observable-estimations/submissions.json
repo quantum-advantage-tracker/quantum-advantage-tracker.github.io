@@ -277,5 +277,16 @@
     "runtimeQuantum": 1740,
     "computeResourcesQuantum": "ibm_boston",
     "institutions": "IBM, Algorithmiq, Flatiron Institute"
+  },
+  {
+    "createdAt": "2026-06-30T18:08:00Z",
+    "url": "https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/issues/201",
+    "name": "ibm_pittsburgh_56x1488_88ns",
+    "circuit": "operator_loschmidt_echo_56x1488",
+    "observableValue": 0.259,
+    "method": "Global rescaling",
+    "runtimeQuantum": 1740,
+    "computeResourcesQuantum": "ibm_pittsburgh",
+    "institutions": "IBM, Algorithmiq, Flatiron Institute"
   }
 ]
