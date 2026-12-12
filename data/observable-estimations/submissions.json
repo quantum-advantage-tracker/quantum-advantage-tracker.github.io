@@ -300,5 +300,20 @@
     "runtimeClassical": 392770,
     "computeResourcesClassical": "128 vCPUs (AMD EPYC 7R13), 334 GiB RAM (allocated)",
     "notes": "We thank Joseph Tindall, who reviewed this submission, for pointing us to the <a href=\"https://joeyt1994.github.io/TensorNetworkQuantumSimulator.jl/\" target=\"_blank\" rel=\"noopener noreferrer\">TensorNetworkQuantumSimulator.jl</a> package and providing an additional benchmark: a simulation with bond dimension 512 on an RTX A100 GPU reaches a simulation fidelity of 0.6911 in 892 seconds, with a magnetization expectation value of 0.456499, using this package."
+  },
+  {
+    "createdAt": "2026-05-22T08:29:28Z",
+    "url": "https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/issues/170",
+    "name": "QESEM (unbiased), ibm_boston, ZZd2, 51qx16c",
+    "circuit": "floquet_mixed_field_ising_zzd2_51qx16c",
+    "observableValue": 0.2657,
+    "errorBoundLow": 0.25,
+    "errorBoundHigh": 0.2814,
+    "method": "QESEM, IBM (unbiased)",
+    "institutions": "Qedma, IBM, Riken, BlueQubit",
+    "runtimeQuantum": 6228,
+    "runtimeClassical": 3471,
+    "computeResourcesQuantum": "ibm_boston",
+    "computeResourcesClassical": "32 CPUS 32 GB"
   }
 ]
