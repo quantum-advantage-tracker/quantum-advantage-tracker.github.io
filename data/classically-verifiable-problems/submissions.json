@@ -216,5 +216,18 @@
     "notes": "Core-only exact TN; peak = Helios-1 #246; 89 s CPU",
     "authors": "Dylan Neve, Claude (Anthropic)",
     "institutions": "qsim-lab"
+  },
+  {
+    "createdAt": "2026-10-05T15:43:23Z",
+    "url": "https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/issues/252",
+    "name": "qsimlab_deobfuscation_tn_P12_98x2457",
+    "circuit": "peaked_circuit_P12_Hqap_98x2457",
+    "value": "100",
+    "method": "Structural de-obfuscation (identity blocks -> wire permutation) + exact tensor-network contraction of the core",
+    "runtimeClassical": 182,
+    "computeResourcesClassical": "Intel Xeon Gold 6548Y+ VM (16 vCPU, shared), single Python process",
+    "notes": "Core-only exact TN; peak = Helios-1 #247; 182 s CPU",
+    "authors": "Dylan Neve, Claude (Anthropic)",
+    "institutions": "qsim-lab"
   }
 ]
