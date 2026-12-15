@@ -238,5 +238,19 @@
     "notes": "Nine-geometry classical baseline; 3.00 Å is representative.",
     "authors": "Monit Sharma, Hoong Chuin Lau",
     "institutions": "Singapore Management University"
+  },
+  {
+    "createdAt": "2026-11-13T11:43:16Z",
+    "url": "https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/issues/265",
+    "name": "BS-UHF-SQD",
+    "hamiltonian": "4fe_4s_54e_36o",
+    "energy": -327.235076,
+    "errorBoundLow": -0.0102,
+    "method": "SQD (BS-UHF reference, LUCJ ansatz, configuration recovery)",
+    "computeResourcesQuantum": "IBM Heron r2 (ibm_kingston, 156 qubits)",
+    "computeResourcesClassical": "RIKEN ROQUO: 36 nodes x (4 NVIDIA Blackwell GB200 GPUs + 2 Grace CPUs), 144 GPUs/MPI ranks",
+    "notes": "Fe4S4 CAS(54e,36o) d=3e10; fit E(dmax=8.86e15)=-327.244111",
+    "authors": "Kunal Kumar, Tomonori Shirakawa, Boseong Kim, Ryo Wakizaka, Ikko Hamamura, Mitsuhisa Sato, Seiji Yunoki, Mario Motta, Hiroshi Horii, Yuri Kobayashi",
+    "institutions": "IBM Quantum, Riken,  NVIDIA Corporation"
   }
 ]
