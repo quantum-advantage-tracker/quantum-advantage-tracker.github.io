@@ -265,9 +265,9 @@
     "energy": -327.2393952,
     "errorBoundLow": -0.0059,
     "errorBoundHigh": 0,
-    "method": "\" DMRG (block2, SU(2) spin-adapted, bond dimension 4000)\"",
+    "method": "DMRG (block2, SU(2) spin-adapted, bond dimension 4000)",
     "runtimeClassical": 86413,
-    "computeResourcesClassical": "\"RIKEN ROQUO: 1 node, 144 cores (Grace CPUs), 136 threads, 1.5 TB RAM\"",
+    "computeResourcesClassical": "RIKEN ROQUO: 1 node, 144 cores (Grace CPUs), 136 threads, 1.5 TB RAM",
     "authors": "Kunal Kumar, Tomonori Shirakawa, Boseong Kim, Ryo Wakizaka, Ikko Hamamura, Mitsuhisa  Sato, Seiji Yunoki, Mario Motta, Hiroshi Horii, Yuri Kobayashi",
     "institutions": "IBM Quantum, RIKEN, NVIDIA Corporation"
   }
