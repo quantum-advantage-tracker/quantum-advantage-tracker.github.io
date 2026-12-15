@@ -256,5 +256,19 @@
     "notes": "Fe4S4 CAS(54e,36o) d=3e10; fit E(dmax=8.86e15)=-327.244111",
     "authors": "Kunal Kumar, Tomonori Shirakawa, Boseong Kim, Ryo Wakizaka, Ikko Hamamura, Mitsuhisa Sato, Seiji Yunoki, Mario Motta, Hiroshi Horii, Yuri Kobayashi",
     "institutions": "IBM Quantum, Riken,  NVIDIA Corporation"
+  },
+  {
+    "createdAt": "2026-12-15T14:51:22Z",
+    "url": "https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/issues/273",
+    "name": "SU(2) DMRG, bond dimension 4000",
+    "hamiltonian": "4fe_4s_54e_36o",
+    "energy": -327.2393952,
+    "errorBoundLow": -0.0059,
+    "errorBoundHigh": 0,
+    "method": "\" DMRG (block2, SU(2) spin-adapted, bond dimension 4000)\"",
+    "runtimeClassical": 86413,
+    "computeResourcesClassical": "\"RIKEN ROQUO: 1 node, 144 cores (Grace CPUs), 136 threads, 1.5 TB RAM\"",
+    "authors": "Kunal Kumar, Tomonori Shirakawa, Boseong Kim, Ryo Wakizaka, Ikko Hamamura, Mitsuhisa  Sato, Seiji Yunoki, Mario Motta, Hiroshi Horii, Yuri Kobayashi",
+    "institutions": "IBM Quantum, RIKEN, NVIDIA Corporation"
   }
 ]
