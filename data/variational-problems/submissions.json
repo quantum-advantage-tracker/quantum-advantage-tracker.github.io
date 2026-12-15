@@ -223,5 +223,20 @@
     "notes": "Explicit unconverged Ritz vector; fresh-action replay",
     "authors": "Shigang Ou",
     "institutions": "Institute of Physics (Chinese Academy of Sciences), DP Technology"
+  },
+  {
+    "createdAt": "2026-12-02T22:58:06Z",
+    "url": "https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/issues/267",
+    "name": "N₂ cc-pVDZ (14e, 28o), 3.00 Å — SU(2) DMRG",
+    "hamiltonian": "n2_3-00_14e_28o",
+    "energy": -108.96150974729332,
+    "method": "Spin-adapted density matrix renormalization group (SU(2) DMRG) in D2h natural orbitals, with bond dimension M = 6000 at 3.00 Å.",
+    "runtimeQuantum": 0,
+    "runtimeClassical": 11239,
+    "computeResourcesQuantum": "Zero quantum shots. The calculation used CPUs throughout.",
+    "computeResourcesClassical": "Intel Xeon Gold 6154 CPUs. For the **3.00 Å point**, the two recorded production windows total approximately **11,239 s (3 h 7 min)** of elapsed wall time. The second calculation resumed from the checkpoint produced by the first.\n\n| Production phase | CPU threads | Elapsed time | Peak resident memory |\n|---|---:|---:|---:|\n| Orbital preparation, DMRG through M = 4000, final sweeps and energy replay | 18 | 3,524 s | 60.26 GiB |\n| Continuation through M = 5000 and 6000, final sweeps and energy replay | 10 | 7,715 s | 57.71 GiB |\n\nBoth runs used a 48 GiB block2 stack. The first interval ends at the launch of the next geometry. The second runs from the recorded continuation start to the worker replay report. The sum excludes the calendar gap, setup outside these intervals, and the separate verification audit. That audit took 1,103 s, including 303 s for the checkpoint contraction. [DMRG stage records](https://github.com/MonitSharma/n2-dmrg-benchmark/blob/v1.0.0/benchmark/runs/R3-00/progress.json) · [Worker replay](https://github.com/MonitSharma/n2-dmrg-benchmark/blob/v1.0.0/benchmark/runs/R3-00/replay.json) · [Audit timings](https://github.com/MonitSharma/n2-dmrg-benchmark/blob/v1.0.0/benchmark/runs/R3-00/audit.json)",
+    "notes": "Nine-geometry classical baseline; 3.00 Å is representative.",
+    "authors": "Monit Sharma, Hoong Chuin Lau",
+    "institutions": "Singapore Management University"
   }
 ]
