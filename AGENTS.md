@@ -34,9 +34,9 @@ Submissions are **never edited by hand**. The pipeline is:
 
 1. Contributor opens a GitHub issue using one of the templates in `.github/ISSUE_TEMPLATE/` (six templates: regular + "problem" variants for each of the three trackers).
 2. A maintainer adds the `verified` label.
-3. `.github/workflows/verify-issue.yml` fires: it picks the matching template based on the `path: <tracker>` and `problem submission` labels, parses the issue body with `issue-ops/parser`, runs `.github/workflows/parse-submission.js` to coerce numeric fields and prepend `createdAt` / `url`, appends the result to `data/<tracker>/submissions.json` via `jq`, and opens a PR.
+3. `.github/workflows/verify-issue.yml` fires: it picks the matching template based on the `path: <tracker>` and `problem submission` labels, parses the issue body with `issue-ops/parser`, runs `.github/actions/parse-submission/parse-submission.js` to coerce numeric fields and prepend `createdAt` / `url`, validates the result (`validate-submission.js` rejects non-numeric values in numeric fields and line breaks in single-line fields), appends the result to `data/<tracker>/submissions.json` via `jq`, and opens a PR.
 
-If you change a submission field, update **all** of: the relevant issue template(s), `parse-submission.js` (numeric field list), the `*Submission` type in `src/types/submissions.ts`, and the table/chart adapters that read it. The exponential-number marker hack in `parse-submission.js` exists because `JSON.stringify` would otherwise quote scientific notation as a string — preserve that pattern if extending the numeric list.
+If you change a submission field, update **all** of: the relevant issue template(s), `.github/actions/parse-submission/numeric-fields.json` (numeric field list, shared by the parser and validator), the `*Submission` type in `src/types/submissions.ts`, and the table/chart adapters that read it. The exponential-number marker hack in `parse-submission.js` exists because `JSON.stringify` would otherwise quote scientific notation as a string — preserve that pattern if extending the numeric list.
 
 ## Conventions worth knowing
 

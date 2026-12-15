@@ -20,12 +20,19 @@ outputs:
     description: Captured stdout+stderr of `npm run typecheck` (empty when passed).
     value: ${{ steps.typecheck.outputs.output }}
   validation_errors:
-    description: One error per line for single-line fields containing line breaks (empty when valid).
+    description: One error per line for non-numeric numeric fields or single-line fields containing line breaks (empty when valid).
     value: ${{ steps.validate.outputs.errors }}
 
 runs:
   using: composite
   steps:
+    # Set up Node first so the parse/validate scripts below run on the pinned
+    # version (they rely on ES modules and JSON import attributes).
+    - uses: actions/setup-node@v7
+      with:
+        node-version-file: 'package.json'
+        cache: 'npm'
+
     - name: Determine path based on labels
       id: path_selector
       shell: bash
@@ -96,7 +103,7 @@ runs:
         SUBMISSION=$(node "$GITHUB_ACTION_PATH/parse-submission.js" "$INPUT_JSON")
         echo "submission=$SUBMISSION" >> $GITHUB_OUTPUT
 
-    - name: Validate single-line fields
+    - name: Validate submission fields
       id: validate
       shell: bash
       env:
@@ -121,11 +128,6 @@ runs:
         SUBMISSIONS_PATH="data/${PATH_LABEL}/submissions.json"
         tmp_file=$(mktemp)
         jq ". += [${SUBMISSION}]" "$SUBMISSIONS_PATH" > "$tmp_file" && mv "$tmp_file" "$SUBMISSIONS_PATH"
-
-    - uses: actions/setup-node@v6
-      with:
-        node-version-file: 'package.json'
-        cache: 'npm'
 
     - name: Install deps
       shell: bash
