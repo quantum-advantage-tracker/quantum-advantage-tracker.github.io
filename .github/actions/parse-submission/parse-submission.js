@@ -1,3 +1,6 @@
+// Shared with validate-submission.js, which rejects values left as strings here.
+import numericFields from './numeric-fields.json' with { type: 'json' };
+
 const inputJsonString = process.argv[2];
 const data = JSON.parse(inputJsonString);
 
@@ -18,29 +21,18 @@ if (Array.isArray(data.hamiltonian)) {
 
 delete data.methodProof;
 
-const numericFields = [
-  'runtimeQuantum',
-  'runtimeClassical',
-  'observableValue',
-  'errorBoundLow',
-  'errorBoundHigh',
-  'energy',
-  'qubits',
-  'gates',
-];
-
 for (const key of numericFields) {
   if (!(key in data)) continue;
 
   const originalValue = data[key];
   const parsedNumber = Number(originalValue);
-  if (isNaN(parsedNumber)) {
-    delete data[key];
-  } else {
-    data[key] = originalValue.toLowerCase().includes('e')
-      ? 'EXPONENTIAL_MARKER_' + parsedNumber.toExponential()
-      : parsedNumber;
-  }
+  // Leave non-numeric values as raw strings so validate-submission.js can
+  // flag them instead of silently dropping the field.
+  if (!Number.isFinite(parsedNumber)) continue;
+
+  data[key] = originalValue.toLowerCase().includes('e')
+    ? 'EXPONENTIAL_MARKER_' + parsedNumber.toExponential()
+    : parsedNumber;
 }
 
 const output = JSON.stringify({
