@@ -210,5 +210,18 @@
     "runtimeClassical": 4844.57,
     "computeResourcesClassical": "40 Node x Intel Xeon Platinum 8480+ (One node has 112 cores with 110 GiB memory) = 4480 cores",
     "institutions": "Qunova Computing, RIKEN"
+  },
+  {
+    "createdAt": "2026-08-10T12:14:53Z",
+    "url": "https://github.com/quantum-advantage-tracker/quantum-advantage-tracker.github.io/issues/239",
+    "name": "[2Fe-2S] (30e, 20o) Davidson Ritz",
+    "hamiltonian": "2fe_2s_30e_20o",
+    "energy": -116.60560912042631,
+    "method": "Checkpointed full-space Davidson Ritz (PySCF 2.14.0)",
+    "runtimeClassical": 32746,
+    "computeResourcesClassical": "64 CPU threads; 512 GiB memory allocation; PySCF 2.14.0",
+    "notes": "Explicit unconverged Ritz vector; fresh-action replay",
+    "authors": "Shigang Ou",
+    "institutions": "Institute of Physics (Chinese Academy of Sciences), DP Technology"
   }
 ]
