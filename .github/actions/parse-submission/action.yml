@@ -105,7 +105,7 @@ runs:
       run: |
         {
           echo "errors<<__VALIDATION_EOF__"
-          node "$GITHUB_ACTION_PATH/validate-submission.mjs" "$TEMPLATE"
+          node "$GITHUB_ACTION_PATH/validate-submission.js" "$TEMPLATE"
           echo
           echo "__VALIDATION_EOF__"
         } >> $GITHUB_OUTPUT
