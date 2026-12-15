@@ -2,9 +2,9 @@ name: Parse submission
 description: >-
   Determine the submission path from issue labels, parse the issue body with the
   matching issue-form template, post-process the JSON, and run npm typecheck on
-  it. Assumes the repository is already checked out. Typecheck failure does not
-  fail the action — the result is exposed via outputs so the caller can render
-  it back to the user.
+  it. Assumes the repository is already checked out. Typecheck and validation
+  failures do not fail the action — the results are exposed via outputs so the
+  caller can render them back to the user.
 
 outputs:
   path_label:
@@ -19,6 +19,9 @@ outputs:
   typecheck_errors:
     description: Captured stdout+stderr of `npm run typecheck` (empty when passed).
     value: ${{ steps.typecheck.outputs.output }}
+  validation_errors:
+    description: One error per line for single-line fields containing line breaks (empty when valid).
+    value: ${{ steps.validate.outputs.errors }}
 
 runs:
   using: composite
@@ -92,6 +95,20 @@ runs:
       run: |
         SUBMISSION=$(node "$GITHUB_ACTION_PATH/parse-submission.js" "$INPUT_JSON")
         echo "submission=$SUBMISSION" >> $GITHUB_OUTPUT
+
+    - name: Validate single-line fields
+      id: validate
+      shell: bash
+      env:
+        SUBMISSION: ${{ steps.modify_json.outputs.submission }}
+        TEMPLATE: .github/ISSUE_TEMPLATE/${{ steps.path_selector.outputs.selected_issue_template }}
+      run: |
+        {
+          echo "errors<<__VALIDATION_EOF__"
+          node "$GITHUB_ACTION_PATH/validate-submission.mjs" "$TEMPLATE"
+          echo
+          echo "__VALIDATION_EOF__"
+        } >> $GITHUB_OUTPUT
 
     # Append the parsed submission to its data file so the next step's `tsc`
     # can see it. The runner workspace is ephemeral, so this never reaches main.

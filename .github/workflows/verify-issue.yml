@@ -83,15 +83,22 @@ jobs:
           SUBMISSION: ${{ steps.parse.outputs.submission }}
           TYPECHECK_PASSED: ${{ steps.parse.outputs.typecheck_passed }}
           TYPECHECK_ERRORS: ${{ steps.parse.outputs.typecheck_errors }}
+          VALIDATION_ERRORS: ${{ steps.parse.outputs.validation_errors }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
         run: |
           node ./.github/actions/parse-submission/build-preview-body.js \
             | gh issue comment "$ISSUE_NUMBER" --body-file -
+          FAILED=0
+          if [ -n "${VALIDATION_ERRORS//[[:space:]]/}" ]; then
+            echo "::error::Validation failed; the preview was posted with the errors."
+            FAILED=1
+          fi
           if [ "$TYPECHECK_PASSED" != "true" ]; then
             echo "::error::Typecheck failed; the preview was posted with the errors."
-            exit 1
+            FAILED=1
           fi
+          exit $FAILED
 
   regenerate_preview:
     runs-on: ubuntu-latest
@@ -121,6 +128,7 @@ jobs:
           SUBMISSION: ${{ steps.parse.outputs.submission }}
           TYPECHECK_PASSED: ${{ steps.parse.outputs.typecheck_passed }}
           TYPECHECK_ERRORS: ${{ steps.parse.outputs.typecheck_errors }}
+          VALIDATION_ERRORS: ${{ steps.parse.outputs.validation_errors }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           AUTHOR=$(printf '%s' "$COMMENT_BODY" | grep -oE 'Submission verified by @[A-Za-z0-9_-]+' | head -1 | sed -E 's/^Submission verified by @//')
@@ -131,10 +139,16 @@ jobs:
           export AUTHOR
           node ./.github/actions/parse-submission/build-preview-body.js \
             | gh api -X PATCH "repos/$REPO/issues/comments/$COMMENT_ID" -F body=@-
+          FAILED=0
+          if [ -n "${VALIDATION_ERRORS//[[:space:]]/}" ]; then
+            echo "::error::Validation failed; the preview was updated with the errors."
+            FAILED=1
+          fi
           if [ "$TYPECHECK_PASSED" != "true" ]; then
             echo "::error::Typecheck failed; the preview was updated with the errors."
-            exit 1
+            FAILED=1
           fi
+          exit $FAILED
 
   apply_preview:
     runs-on: ubuntu-latest
