@@ -1,5 +1,11 @@
 # Floquet Mixed-Field Ising Dynamics
 
+## Paper and Data
+
+- **Paper**: Leviatan et al., [Resolving Structure in Prethermal Floquet Dynamics with Precision Quantum Computation](https://arxiv.org/pdf/2607.24937), arXiv:2607.24937 (2026).
+- **Data**: [Floquet dynamics data on Zenodo](https://zenodo.org/records/25236951).
+
+
 [//]: # ()
 [//]: # (`floquet_mixed_field_ising_mag_51qx16c`:)
 
